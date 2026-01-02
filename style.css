@@ -789,4 +789,18 @@ h1 {
         flex-direction: row; /* Keep it inline if space allows, but center */
         justify-content: center;
     }
+
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px; /* Saves space on small screens */
+    }
+    h1 {
+        font-size: 1.8em; /* Keeps the title from wrapping too much */
+    }
+    #recommendationsGrid {
+        grid-template-columns: 1fr 1fr; /* Shows 2 movies side-by-side instead of 1 */
+        gap: 10px;
+    }
 }
