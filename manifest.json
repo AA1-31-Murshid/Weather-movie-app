@@ -1,0 +1,17 @@
+{
+  "short_name": "WeatherWatch",
+  "name": "Weather Movie Recommender",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3211/3211333.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "index.html",
+  "background_color": "#89f7fe",
+  "theme_color": "#66a6ff",
+  "display": "standalone",
+  "scope": "/",
+  "description": "Get movie recommendations based on your local weather."
+}
